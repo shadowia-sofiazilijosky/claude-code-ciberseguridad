@@ -1,0 +1,7 @@
+# Ejemplo de regla de Suricata (Capítulo 13)
+# Detecta tráfico TLS con un hash JA3 específico ya documentado como
+# asociado a una campaña o herramienta conocida.
+
+alert tls any any -> any any (msg:"Posible C2 - JA3 conocido (ejemplo educativo)"; \
+  ja3.hash; content:"e7d705a3286e19ea42f587b344ee6865"; \
+  sid:1000042; rev:1;)

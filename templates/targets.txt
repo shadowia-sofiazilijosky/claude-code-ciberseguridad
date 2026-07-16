@@ -1,0 +1,4 @@
+# Lista de alcance autorizado (Capítulo 2 y 7 del libro).
+# Solo los hosts/dominios listados acá están dentro del alcance.
+lab-target
+lab-metasploitable

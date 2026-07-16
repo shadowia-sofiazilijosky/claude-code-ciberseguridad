@@ -1,0 +1,21 @@
+version: '3.8'
+
+# Laboratorio del Capítulo 2 — red aislada, sin salida a internet real.
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: lab-target
+    ports:
+      - "8080:80"
+    networks:
+      - lab-net
+
+  metasploitable:
+    image: tleemcjr/metasploitable2
+    container_name: lab-metasploitable
+    networks:
+      - lab-net
+
+networks:
+  lab-net:
+    internal: true  # sin conectividad de salida a internet

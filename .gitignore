@@ -1,0 +1,6 @@
+# Artefactos generados al correr los scripts (no versionar)
+*.png
+*.log
+.env
+__pycache__/
+*.pyc
