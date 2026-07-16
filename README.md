@@ -35,7 +35,7 @@ artificial"**, de Sofía Zilijosky (ShadowIA).
 
 - 📖 El libro completo está disponible en Amazon KDP.
 - 🎁 Material extra (checklists interactivas, FAQ, actualizaciones) en el
-  [Bonus Vault de Notion](https://app.notion.com/p/39fc447de51b81f89bcacf28dc083d59)
+  [Bonus Vault de Notion](https://possible-cello-525.notion.site/Claude-Code-para-Ciberseguridad-Recursos-Extra-39fc447de51b81f89bcacf28dc083d59)
   — acceso exclusivo para compradores del libro.
 
 ## Licencia de uso
